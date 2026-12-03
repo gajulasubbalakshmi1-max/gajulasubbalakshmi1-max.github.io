@@ -4,115 +4,96 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Subbalakshmi | Personal Portfolio</title>
+<title>Subbalakshmi | AI & Physics</title>
 <style>
-* { margin:0; padding:0; box-sizing:border-box; }
-body {
-  font-family: Arial, sans-serif;
-  background:#0b1020;
-  color:#f5f5f5;
-  line-height:1.7;
-}
-nav {
-  padding:24px 8%;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  border-bottom:1px solid #252d40;
-}
-.logo {font-size:21px;font-weight:bold;color:#9eafff;}
-nav a {color:#ccc;text-decoration:none;margin-left:20px;font-size:14px;}
-.hero {
-  padding:110px 10%;
-  max-width:1100px;
-  margin:auto;
-}
-.tag {color:#9eafff;font-size:14px;letter-spacing:2px;}
-h1 {font-size:clamp(40px,7vw,68px);line-height:1.15;margin:20px 0;}
-h1 span {color:#9eafff;}
-.intro {color:#b7bfd0;max-width:650px;font-size:18px;}
-.btn {
-  display:inline-block;
-  margin-top:30px;
-  padding:12px 23px;
-  background:#9eafff;
-  color:#101629;
-  border-radius:7px;
-  text-decoration:none;
-  font-weight:bold;
-}
-section {padding:65px 10%;max-width:1100px;margin:auto;}
-h2 {font-size:30px;margin-bottom:20px;}
-p {color:#b7bfd0;}
-.cards {display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:25px;}
-.card {background:#151d31;padding:25px;border:1px solid #28334d;border-radius:12px;}
-.card h3 {margin-bottom:10px;color:#c2ceff;}
-footer {text-align:center;padding:35px;color:#929bb0;border-top:1px solid #252d40;}
-@media(max-width:600px){nav{padding:20px 5%;}nav a{margin-left:8px;font-size:12px;}.hero{padding:75px 7%;}section{padding:50px 7%;}}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:#080c18;color:#f5f6fc;font-family:Arial,sans-serif;line-height:1.7}
+nav{height:75px;padding:0 9%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #20283a;position:sticky;top:0;background:#080c18ee;z-index:10}
+.logo{font-size:21px;font-weight:700;color:#b4a0ff}
+nav a{color:#b7bfd0;text-decoration:none;margin-left:25px;font-size:14px}
+nav a:hover{color:#b4a0ff}
+.hero{min-height:590px;padding:120px 10%;display:flex;flex-direction:column;justify-content:center;background:radial-gradient(ellipse at 80% 20%,#30205c55,transparent 45%)}
+.tag{color:#b4a0ff;letter-spacing:3px;font-size:12px;font-weight:bold}
+h1{font-size:clamp(45px,7vw,76px);line-height:1.12;margin:22px 0}
+h1 span{background:linear-gradient(90deg,#b4a0ff,#7c9dff);background-clip:text;color:transparent}
+.intro{max-width:650px;color:#aab3c7;font-size:18px}
+.btn{display:inline-block;margin-top:30px;padding:12px 25px;background:#a68cff;color:#0b1020;border-radius:7px;text-decoration:none;font-weight:bold;width:fit-content}
+.btn:hover{background:#c0adff;transform:translateY(-2px)}
+section{padding:85px 10%;max-width:1250px;margin:auto}
+.eyebrow{color:#a68cff;font-size:12px;letter-spacing:3px;font-weight:bold}
+h2{font-size:35px;margin:8px 0 25px}
+.description{color:#aab3c7;max-width:800px;font-size:16px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin-top:35px}
+.card{background:linear-gradient(145deg,#151e33,#101729);border:1px solid #28334b;border-radius:14px;padding:27px;transition:.3s}
+.card:hover{border-color:#a68cff;transform:translateY(-5px)}
+.card h3{color:#c6b5ff;margin-bottom:12px;font-size:19px}
+.card p{color:#aab3c7;font-size:14px}
+.skills{display:flex;flex-wrap:wrap;gap:12px;margin-top:25px}
+.skill{border:1px solid #3a4160;background:#151d31;padding:9px 17px;border-radius:30px;color:#c9c4e8;font-size:13px}
+.contact{background:radial-gradient(ellipse at 50% 100%,#39236a44,transparent 65%);text-align:center;border-top:1px solid #20283a;border-bottom:1px solid #20283a}
+.contact .description{margin:auto}
+footer{text-align:center;padding:30px;color:#778198;font-size:13px}
+@media(max-width:600px){nav{padding:0 5%}nav a{margin-left:10px;font-size:12px}.hero{padding:90px 7%;min-height:520px}section{padding:65px 7%}h2{font-size:29px}}
 </style>
 </head>
 <body>
 
 <nav>
-  <div class="logo">Subbalakshmi.</div>
-  <div>
-    <a href="#about">About</a>
-    <a href="#expertise">Expertise</a>
-    <a href="#contact">Contact</a>
-  </div>
+<div class="logo">Subbalakshmi.</div>
+<div>
+<a href="#about">About</a>
+<a href="#expertise">Expertise</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</div>
 </nav>
 
-<div class="hero">
-  <div class="tag">WELCOME TO MY PORTFOLIO</div>
-  <h1>Hello, I'm<br><span>Subbalakshmi.</span></h1>
-  <p class="intro">
-    Physics enthusiast, educator and AI evaluation contributor.
-    Exploring the intersection of science, education and artificial intelligence.
-  </p>
-  <a class="btn" href="#about">Discover More →</a>
-</div>
+<header class="hero">
+<div class="tag">PHYSICS · EDUCATION · ARTIFICIAL INTELLIGENCE</div>
+<h1>Hello, I'm<br><span>Subbalakshmi.</span></h1>
+<p class="intro">Exploring the world of Physics, Artificial Intelligence and Education. Passionate about scientific reasoning, challenging problems and improving the quality of AI.</p>
+<a class="btn" href="#about">Explore My Portfolio →</a>
+</header>
 
 <section id="about">
-  <h2>About Me</h2>
-  <p>
-    I have an academic background in Science and Education.
-    I am interested in physics, teaching, AI model evaluation
-    and developing high-quality educational content.
-    I enjoy solving challenging problems and exploring new technologies.
-  </p>
+<div class="eyebrow">A LITTLE ABOUT ME</div>
+<h2>Curiosity drives everything.</h2>
+<p class="description">I have an academic background in Science and Education, with a strong interest in Physics, AI evaluation and educational content development. I enjoy analysing complex problems, evaluating reasoning and making difficult concepts easier to understand.</p>
 </section>
 
 <section id="expertise">
-  <h2>Areas of Expertise</h2>
-  <div class="cards">
-    <div class="card">
-      <h3>Physics</h3>
-      <p>Physics concepts, problem solving and scientific reasoning.</p>
-    </div>
-    <div class="card">
-      <h3>AI Evaluation</h3>
-      <p>Evaluating AI responses for accuracy, reasoning and quality.</p>
-    </div>
-    <div class="card">
-      <h3>Education</h3>
-      <p>Teaching mathematics and science through clear explanations.</p>
-    </div>
-    <div class="card">
-      <h3>AI Content</h3>
-      <p>Creating challenging questions and educational content.</p>
-    </div>
-  </div>
+<div class="eyebrow">WHAT I DO</div>
+<h2>Areas of Expertise</h2>
+<div class="cards">
+<div class="card"><h3>01 / Physics</h3><p>Scientific concepts, advanced problem-solving, logical reasoning and physics education.</p></div>
+<div class="card"><h3>02 / AI Evaluation</h3><p>Evaluating AI-generated answers for factual accuracy, reasoning quality and instruction compliance.</p></div>
+<div class="card"><h3>03 / Education</h3><p>Teaching mathematics and science through structured explanations and step-by-step problem solving.</p></div>
+<div class="card"><h3>04 / AI Content</h3><p>Developing challenging questions and educational material to test AI capabilities.</p></div>
+</div>
 </section>
 
-<section id="contact">
-  <h2>Let's Connect</h2>
-  <p>Interested in collaborating or discussing opportunities?</p>
-  <a class="btn" href="mailto:YOUR_EMAIL@example.com">Contact Me</a>
+<section id="projects">
+<div class="eyebrow">MY INTERESTS</div>
+<h2>Areas I'm Exploring</h2>
+<div class="skills">
+<span class="skill">Physics Problem Solving</span>
+<span class="skill">AI Model Evaluation</span>
+<span class="skill">Scientific Reasoning</span>
+<span class="skill">JEE Physics</span>
+<span class="skill">AI Training</span>
+<span class="skill">Educational Content</span>
+<span class="skill">Mathematics Education</span>
+</div>
 </section>
 
-<footer>
-  © 2026 Subbalakshmi. All rights reserved.
-</footer>
+<section class="contact" id="contact">
+<div class="eyebrow">GET IN TOUCH</div>
+<h2>Let's Connect.</h2>
+<p class="description">Open to meaningful collaborations, AI projects, educational opportunities and interesting conversations.</p>
+<a class="btn" href="mailto:YOUR_EMAIL@example.com">Send Me an Email →</a>
+</section>
 
+<footer>© 2026 Subbalakshmi. Built with curiosity.</footer>
 </body>
 </html>
