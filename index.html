@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Subbalakshmi | Personal Portfolio</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body {
+  font-family: Arial, sans-serif;
+  background:#0b1020;
+  color:#f5f5f5;
+  line-height:1.7;
+}
+nav {
+  padding:24px 8%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  border-bottom:1px solid #252d40;
+}
+.logo {font-size:21px;font-weight:bold;color:#9eafff;}
+nav a {color:#ccc;text-decoration:none;margin-left:20px;font-size:14px;}
+.hero {
+  padding:110px 10%;
+  max-width:1100px;
+  margin:auto;
+}
+.tag {color:#9eafff;font-size:14px;letter-spacing:2px;}
+h1 {font-size:clamp(40px,7vw,68px);line-height:1.15;margin:20px 0;}
+h1 span {color:#9eafff;}
+.intro {color:#b7bfd0;max-width:650px;font-size:18px;}
+.btn {
+  display:inline-block;
+  margin-top:30px;
+  padding:12px 23px;
+  background:#9eafff;
+  color:#101629;
+  border-radius:7px;
+  text-decoration:none;
+  font-weight:bold;
+}
+section {padding:65px 10%;max-width:1100px;margin:auto;}
+h2 {font-size:30px;margin-bottom:20px;}
+p {color:#b7bfd0;}
+.cards {display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:25px;}
+.card {background:#151d31;padding:25px;border:1px solid #28334d;border-radius:12px;}
+.card h3 {margin-bottom:10px;color:#c2ceff;}
+footer {text-align:center;padding:35px;color:#929bb0;border-top:1px solid #252d40;}
+@media(max-width:600px){nav{padding:20px 5%;}nav a{margin-left:8px;font-size:12px;}.hero{padding:75px 7%;}section{padding:50px 7%;}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">Subbalakshmi.</div>
+  <div>
+    <a href="#about">About</a>
+    <a href="#expertise">Expertise</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="tag">WELCOME TO MY PORTFOLIO</div>
+  <h1>Hello, I'm<br><span>Subbalakshmi.</span></h1>
+  <p class="intro">
+    Physics enthusiast, educator and AI evaluation contributor.
+    Exploring the intersection of science, education and artificial intelligence.
+  </p>
+  <a class="btn" href="#about">Discover More →</a>
+</div>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    I have an academic background in Science and Education.
+    I am interested in physics, teaching, AI model evaluation
+    and developing high-quality educational content.
+    I enjoy solving challenging problems and exploring new technologies.
+  </p>
+</section>
+
+<section id="expertise">
+  <h2>Areas of Expertise</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Physics</h3>
+      <p>Physics concepts, problem solving and scientific reasoning.</p>
+    </div>
+    <div class="card">
+      <h3>AI Evaluation</h3>
+      <p>Evaluating AI responses for accuracy, reasoning and quality.</p>
+    </div>
+    <div class="card">
+      <h3>Education</h3>
+      <p>Teaching mathematics and science through clear explanations.</p>
+    </div>
+    <div class="card">
+      <h3>AI Content</h3>
+      <p>Creating challenging questions and educational content.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Let's Connect</h2>
+  <p>Interested in collaborating or discussing opportunities?</p>
+  <a class="btn" href="mailto:YOUR_EMAIL@example.com">Contact Me</a>
+</section>
+
+<footer>
+  © 2026 Subbalakshmi. All rights reserved.
+</footer>
+
+</body>
+</html>
